@@ -1,0 +1,28 @@
+{
+  "data": {
+    "title": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "What is ReactEdge Go?",
+        "answer": "ReactEdge Go is a Next.js starter project that brings together reusable ReactEdge widgets and instructions called skills for AI coding agents."
+      },
+      {
+        "question": "What can I build with it?",
+        "answer": "You can start with a single page and add features as your site grows. For example, a local business might start with an FAQ and add a contact form when it starts taking enquiries."
+      },
+      {
+        "question": "What are the benefits of using widgets?",
+        "answer": "You can reuse a feature across pages and change its content without rewriting its behaviour. For this FAQ, editing an answer leaves the layout and the controls for opening each question untouched."
+      },
+      {
+        "question": "How does ReactEdge Go work?",
+        "answer": "You describe a feature to your coding agent. The project skills guide it through installing the widget, creating a contract that holds your content and settings, and adding the widget to your Next.js page."
+      },
+      {
+        "question": "Who is ReactEdge Go designed for?",
+        "answer": "It’s for developers and teams who use AI coding agents to build Next.js sites and want a consistent way to add, update and remove features."
+      }
+    ]
+  },
+  "settings": { "colour": "var(--primary)" }
+}

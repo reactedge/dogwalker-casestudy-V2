@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #164b71;
+  --ink: #122e45;
+  --accent: #f16632;
+  --paper: #fff;
+  --canvas: #eff4f8;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+  width: min(56rem, 92%);
+  margin: clamp(1rem, 6vh, 5rem) auto;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: clamp(1.25rem, 5vw, 3rem);
+  border-radius: 1.5rem;
+  background: var(--paper);
+  box-shadow: 0 6px 24px #122e450a;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--paper);
+  background: linear-gradient(110deg, var(--ink), var(--primary));
+}
+
+.hero h1 {
+  font-size: clamp(2.25rem, 7vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.hero span {
+  color: var(--accent);
+}
+
+.hero p {
+  margin-top: 1rem;
+  max-width: 40ch;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.hero svg {
+  width: 28%;
+  flex: none;
+}
+
+@media (max-width: 38rem) {
+  .hero svg {
+    display: none;
+  }
+}

@@ -1,0 +1,52 @@
+@import "@reactedge/categoryfaq/styles.css";
+
+.reactedge-categoryfaq .categoryfaq {
+  margin: 0;
+}
+
+.categoryfaq h2 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+}
+
+.reactedge-categoryfaq .categoryfaq__item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+}
+
+.categoryfaq summary::-webkit-details-marker {
+  display: none;
+}
+
+.categoryfaq summary::after {
+  content: "";
+  flex: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  color: var(--primary);
+  background:
+    linear-gradient(currentColor, currentColor) center / 2px 12px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 12px 2px no-repeat,
+    var(--canvas);
+}
+
+.categoryfaq details[open] summary::after {
+  background-size: 0 0, 12px 2px;
+}
+
+.categoryfaq summary:hover,
+.categoryfaq details[open] summary {
+  color: var(--primary);
+}
+
+.categoryfaq__answer {
+  max-width: 68ch;
+}
