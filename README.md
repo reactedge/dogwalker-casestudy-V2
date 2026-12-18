@@ -4,7 +4,7 @@ Build a Next.js website with reusable ReactEdge widgets and a set of engineering
 
 The starter includes one working example. Its homepage uses the ReactEdge FAQ widget to explain ReactEdge Go. You can change every question and answer in a single JSON file while keeping the same layout, server rendering and interactive controls.
 
-[Florist case study](https://github.com/reactedge/florist-casestudy) · [Original prompts](https://github.com/reactedge/florist-casestudy/blob/main/starter-files/SETUP.md) · [Agent instructions](AGENTS.md)
+[Live florist demo](https://florist.reactedge.net/) · [Case study source](https://github.com/reactedge/florist-casestudy) · [Original prompts](https://github.com/reactedge/florist-casestudy/blob/main/starter-files/SETUP.md) · [Agent instructions](AGENTS.md)
 
 ## Run locally
 
