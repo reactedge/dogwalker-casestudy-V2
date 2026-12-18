@@ -1,0 +1,100 @@
+name: Publish ReactEdge Go
+
+on:
+  push:
+    branches: [main]
+    tags:
+      - 'v*'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  SITE_URL: https://go.reactedge.net
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: nextjs-frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: nextjs-frontend/package.json
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run lint
+      - run: pnpm run typecheck
+      - run: pnpm run build
+      - run: node --test test/widget-ssr.test.mjs
+
+  release:
+    needs: typecheck
+    if: github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    environment: reactedge
+    concurrency:
+      group: reactedge-go-production
+      cancel-in-progress: false
+
+    env:
+      SSH_HOST: ${{ secrets.WIDGET_SSH_HOST }}
+      SSH_USER: ${{ secrets.WIDGET_SSH_USER }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup SSH
+        env:
+          SSH_KEY: ${{ secrets.WIDGET_SSH_KEY }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+
+          if [ -z "$SSH_HOST" ]; then
+            echo "ERROR: WIDGET_SSH_HOST not set"
+            exit 1
+          fi
+
+          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts
+
+      - name: Sync Next.js frontend
+        run: |
+          ssh "$SSH_USER@$SSH_HOST" 'mkdir -p /var/www/reactedge-go/nextjs-frontend'
+          rsync -avz \
+            --delete \
+            --exclude ".git" \
+            --exclude ".github" \
+            --exclude ".env*" \
+            --exclude "node_modules" \
+            --exclude ".next" \
+            nextjs-frontend/ \
+            "$SSH_USER@$SSH_HOST:/var/www/reactedge-go/nextjs-frontend/"
+
+      - name: Install, build and restart
+        run: |
+          ssh "$SSH_USER@$SSH_HOST" "SITE_URL='$SITE_URL' bash -se" << 'EOF'
+            set -eu
+            cd /var/www/reactedge-go/nextjs-frontend
+
+            pnpm install --frozen-lockfile
+            pnpm run build
+            frontend_port=$(node -p "require('./ecosystem.config.cjs').apps[0].env.PORT")
+            pm2 startOrRestart ecosystem.config.cjs --only reactedge-go-frontend --update-env
+            html=$(curl -fsS --retry 8 --retry-connrefused --retry-delay 2 "http://127.0.0.1:$frontend_port/")
+            if [[ "$html" != *"ReactEdge Go"* || "$html" != *'class="categoryfaq__list"'* ]]; then
+              echo "ReactEdge Go homepage verification failed" >&2
+              exit 1
+            fi
+            pm2 save
+          EOF
