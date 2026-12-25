@@ -2,26 +2,11 @@
   "data": {
     "title": "Frequently asked questions",
     "faqs": [
-      {
-        "question": "What is ReactEdge Go?",
-        "answer": "ReactEdge Go is a Next.js starter project that brings together reusable ReactEdge widgets and instructions called skills for AI coding agents."
-      },
-      {
-        "question": "What can I build with it?",
-        "answer": "You can start with a single page and add features as your site grows. For example, a local business might start with an FAQ and add a contact form when it starts taking enquiries."
-      },
-      {
-        "question": "What are the benefits of using widgets?",
-        "answer": "You can reuse a feature across pages and change its content without rewriting its behaviour. For this FAQ, editing an answer leaves the layout and the controls for opening each question untouched."
-      },
-      {
-        "question": "How does ReactEdge Go work?",
-        "answer": "You describe a feature to your coding agent. The project skills guide it through installing the widget, creating a contract that holds your content and settings, and adding the widget to your Next.js page."
-      },
-      {
-        "question": "Who is ReactEdge Go designed for?",
-        "answer": "It’s for developers and teams who use AI coding agents to build Next.js sites and want a consistent way to add, update and remove features."
-      }
+      {"question":"How early can a walk start?","answer":"I’m up with the sun. Let me know when you need to leave home and I’ll confirm the earliest slot on my route."},
+      {"question":"Do you walk all breeds?","answer":"Yes, every breed and size is welcome. Tell me how your dog reacts to people, other dogs and unfamiliar places so I can plan a suitable route."},
+      {"question":"What if my dog prefers a slower walk?","answer":"We can stick to level paths and take plenty of sniff breaks. Let me know about any mobility needs before we head out."},
+      {"question":"How much does a walk cost?","answer":"Email me your postcode, preferred walk length and how often you need walks. I’ll confirm the price before we agree a date."},
+      {"question":"How do I arrange a first walk?","answer":"Get in touch with your preferred mornings and a little about your dog. We’ll talk through their routine, lead habits and favourite games."}
     ]
   },
   "settings": { "colour": "var(--primary)" }
