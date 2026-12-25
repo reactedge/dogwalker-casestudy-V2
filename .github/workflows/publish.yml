@@ -1,4 +1,4 @@
-name: Publish ReactEdge Go
+name: Publish dog walker case study
 
 on:
   push:
@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: reactedge-go-production
+  group: dogwalker-production
   cancel-in-progress: false
 
 jobs:
@@ -70,16 +70,16 @@ jobs:
             --exclude "node_modules" \
             --exclude ".next" \
             nextjs-frontend/ \
-            "$SSH_USER@$SSH_HOST:/var/www/reactedge-go/nextjs-frontend/"
+            "$SSH_USER@$SSH_HOST:/var/www/dogwalker/nextjs-frontend/"
 
       - name: Install, build and restart
         run: |
           ssh "$SSH_USER@$SSH_HOST" 'bash -se' << 'EOF'
             set -eu
-            cd /var/www/reactedge-go/nextjs-frontend
+            cd /var/www/dogwalker/nextjs-frontend
 
             pnpm install --frozen-lockfile
             pnpm run build
-            pm2 startOrRestart ecosystem.config.cjs --only reactedge-go-frontend --update-env
+            pm2 startOrRestart ecosystem.config.cjs --only dogwalker-frontend --update-env
             pm2 save
           EOF

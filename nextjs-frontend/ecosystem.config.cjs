@@ -1,14 +1,14 @@
 module.exports = {
   apps: [
     {
-      name: "reactedge-go-frontend",
+      name: "dogwalker-frontend",
       cwd: __dirname,
       script: "pnpm",
       interpreter: "none",
-      args: "start",
+      args: "start --hostname 127.0.0.1",
       env: {
         NODE_ENV: "production",
-        PORT: process.env.PORT || 3008,
+        PORT: 3010,
       },
     },
   ],
