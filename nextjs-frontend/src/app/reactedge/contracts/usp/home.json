@@ -1,0 +1,10 @@
+{
+  "data": {
+    "slides": [
+      { "heading": "Early starts", "text": "First walks of the day, while the world is still waking up." },
+      { "heading": "Every dog welcome", "text": "Big or small, bouncy or shy, I walk at your dog’s pace." },
+      { "heading": "Outdoor adventures", "text": "Beach runs, coastal trails and plenty of time to sniff and play." }
+    ]
+  },
+  "settings": { "theme": "light" }
+}

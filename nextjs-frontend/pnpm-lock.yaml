@@ -172,9 +172,24 @@ importers:
       '@fontsource-variable/nunito':
         specifier: ^5.3.1
         version: 5.3.1
+      '@reactedge/banner':
+        specifier: ^2.0.0
+        version: 2.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@reactedge/categoryfaq':
         specifier: 0.0.5
         version: 0.0.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@reactedge/contactus':
+        specifier: ^1.0.0
+        version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@reactedge/googlereviews':
+        specifier: ^1.0.0
+        version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@reactedge/regionmap':
+        specifier: ^1.0.0
+        version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@reactedge/usp':
+        specifier: ^3.0.1
+        version: 3.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lucide-react:
         specifier: ^1.96.0
         version: 1.96.0(@types/react@19.3.4)(react@19.3.1)
@@ -688,8 +703,38 @@ packages:
     resolution: {integrity: sha512-nn5ozdjYQpUCZlWGuxcJY/KpxkWQs4DcbMCmKojjyrYDEAGy4Ce19NN4v5MduafTwJlbKc99UA8YhSVqq9yPZA==}
     engines: {node: '>=12.4.0'}
 
+  '@reactedge/banner@2.0.0':
+    resolution: {integrity: sha512-7ZgttWSbiQsa1ZM3Q2BcuRJqz+ciIxJj7NwKr2HpMAOV5bpkrxC25Mw4kWl+RqPXYQaw4c74MPScKUSF67pSbQ==}
+    peerDependencies:
+      react: ^19.2.0
+      react-dom: ^19.2.0
+
   '@reactedge/categoryfaq@0.0.5':
     resolution: {integrity: sha512-GSZgT/Ntds9aN/wqhmYdhh8AhfOhxOBOP/Laqw6OJttc9RB7Fo6i7TNC5dCy/O5qLof6/byVDhoCBU/VQgGAxw==}
+    peerDependencies:
+      react: ^19.2.0
+      react-dom: ^19.2.0
+
+  '@reactedge/contactus@1.0.0':
+    resolution: {integrity: sha512-lyONjfxlXVKtH3DiaHdtE4GNV3dhSxtrPHz2ge6xqzF+e4EDlyzlmpJUvm8o/kL3dVYBf7H4vWVqESEYa/5I1g==}
+    peerDependencies:
+      react: ^19.2.0
+      react-dom: ^19.2.0
+
+  '@reactedge/googlereviews@1.0.0':
+    resolution: {integrity: sha512-UpaKPwNK0Jp6J+hRVzhAopvdjGVa54147YQBi0Og9He3FzUGWgZRcQVKuwWPw4VvCo3H/vuIZqbXFxIy/5D6Fw==}
+    peerDependencies:
+      react: ^19.2.0
+      react-dom: ^19.2.0
+
+  '@reactedge/regionmap@1.0.0':
+    resolution: {integrity: sha512-d2Fv2LCcVEbATTlYsNSsFi3iEjKhftP+yKOumSx1zQCp+Nm2QonYnaaCpOn0xOvxoJW0+v+QzRxJzO0KUDm7AA==}
+    peerDependencies:
+      react: ^19.2.0
+      react-dom: ^19.2.0
+
+  '@reactedge/usp@3.0.1':
+    resolution: {integrity: sha512-EyAyMiY65KtYlXRMxoCerP8AJzt0cLFY23A4scT2NWNv5yKIjhxk/WhbA5E/4QFFuT4JBEbD96O3JqqtIaSL6A==}
     peerDependencies:
       react: ^19.2.0
       react-dom: ^19.2.0
@@ -2607,7 +2652,32 @@ snapshots:
 
   '@nolyfill/is-core-module@1.0.39': {}
 
+  '@reactedge/banner@2.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
   '@reactedge/categoryfaq@0.0.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@reactedge/contactus@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@reactedge/googlereviews@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@reactedge/regionmap@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+
+  '@reactedge/usp@3.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)

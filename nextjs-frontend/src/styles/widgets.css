@@ -1,0 +1,25 @@
+@import "@reactedge/banner/styles.css";
+@import "@reactedge/usp/styles.css";
+@import "@reactedge/contactus/styles.css";
+
+.hero .re-banner-slide figure {position:absolute;inset:0}
+.hero .reactedge-banner img.re-banner-image {height:100%;object-fit:cover;padding:0}
+.hero .wrap,.hero .wave,.hero .heart {z-index:2}
+.hero .wrap {position:relative}
+.benefits .reactedge-usp {background:transparent;color:inherit}
+.benefits .reactedge-usp .usp-item {display:block}
+.benefits .usp-item__heading {padding:0}
+.benefits .usp-item__text {line-height:inherit}
+#area h3 {font-size:clamp(32px,3.3vw,54px)}
+.reviews:not(:empty) {margin-top:20px;min-width:0}
+#about > div,footer section {min-width:0}
+#contact .reactedge-contactus {--input-border-color:var(--primary);--input-border-radius:12px}
+#contact .contact :is(input,textarea,select) {padding:10px 14px;font:inherit;width:100%;color:var(--ink)}
+#contact .contact textarea {min-height:110px}
+#contact .contact button {background:var(--primary);color:white;padding:12px 30px;border-radius:99px;font-weight:700}
+#contact .contact button:disabled {opacity:.65;cursor:not-allowed}
+@media(min-width:1101px){.hero .re-banner-slide img {object-position:center}}
+@media(max-width:700px){
+  .hero .re-banner-slide figure {top:auto;height:78vw}
+  .hero .re-banner-slide img {object-position:84% bottom}
+}

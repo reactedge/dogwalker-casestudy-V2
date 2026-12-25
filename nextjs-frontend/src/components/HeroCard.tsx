@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 export default function HeroCard({ children }: { children: ReactNode }) {
   return (
     <div className="hero">
-      <div className="wrap">{children}</div>
+      {children}
       <svg className="heart" aria-hidden="true" viewBox="0 0 90 84" fill="none" stroke="white" strokeWidth="5" strokeLinecap="round">
         <path d="M56 75C35 62 -8 48 7 24Q22 6 46 36C42 -8 86 -6 81 24Q79 43 57 70" />
       </svg>

@@ -19,8 +19,9 @@ nav a:first-child:after {content:"";position:absolute;inset:auto 0 -7px;height:3
 .button {display:inline-flex;justify-content:center;gap:11px;padding:14px 26px;background:var(--primary);color:white;border-radius:99px;font-weight:700;font-size:16px;transition:background .2s}
 .button:hover {background:var(--ink)}
 .bar button {display:none}
-.hero {position:relative;isolation:isolate;background:var(--canvas) url(/beach.webp) center/cover;display:flex;min-height:clamp(540px,43vw,820px);padding:50px 0 78px}
-.hero:before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fffeeff0 -28%,#fffefab0 32%,transparent 60%)}
+.hero {position:relative;isolation:isolate;background:var(--canvas)}
+.hero .re-banner-slide {min-height:clamp(540px,43vw,820px);padding:50px 0 78px}
+.hero:before {content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,#fffeeff0 -28%,#fffefab0 32%,transparent 60%)}
 h1 {font-size:clamp(74px,7vw,136px);letter-spacing:-.055em;line-height:1}
 h1 span {color:var(--primary);position:relative}
 h1 span:after {content:"";position:absolute;inset:85% -3% auto 1%;height:20%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 26'%3E%3Cpath fill='%23ffbd42' d='M1 22Q153 -13 389 10Q410 17 386 17Q171 9 10 26Z'/%3E%3C/svg%3E") center/contain no-repeat}
@@ -30,18 +31,17 @@ h1 span:after {content:"";position:absolute;inset:85% -3% auto 1%;height:20%;bac
 .wave {position:absolute;width:100%;height:4vw;bottom:-1px}
 .heart {position:absolute;width:4.7%;right:12%;top:12%;transform:rotate(22deg)}
 .benefits {display:grid;grid-template-columns:repeat(3,1fr);padding:42px 0 68px}
-.benefits li {display:flex;gap:20px;align-items:center;padding:0 9%;border-left:1px solid #102f452b}
-.benefits li:first-child {padding-left:0;border:none}
-.benefits li:last-child {padding-right:0}
+.benefits > li {display:flex;gap:20px;align-items:center;padding:0 9%;border-left:1px solid #102f452b}
+.benefits > li:first-child {padding-left:0;border:none}
+.benefits > li:last-child {padding-right:0}
 .badge {display:grid;place-items:center;flex:none;width:80px;height:80px;background:var(--canvas);border-radius:55% 45% 58% 42%}
 li:first-child .badge {background:#ffe9b7}
 li:last-child .badge {background:#dceffc}
-.benefits h2,h3 {font-size:clamp(21px,1.65vw,28px);letter-spacing:-.03em}
+h3 {font-size:clamp(21px,1.65vw,28px);letter-spacing:-.03em}
 .benefits p {font-size:16px;margin-top:8px}
 .split {display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center;padding:68px 0}
 #about {border-top:1px solid var(--canvas)}
-.split img,iframe {border-radius:30px;width:100%}
-iframe {margin-top:24px;height:270px}
+.split img {border-radius:30px;width:100%}
 small,.link {font-weight:800}
 small {display:block;text-transform:uppercase;letter-spacing:.14em;margin-bottom:12px}
 h2 {font-size:clamp(32px,3.3vw,54px)}
@@ -59,10 +59,10 @@ footer svg {margin-bottom:10px}
 footer .button svg {margin:0}
 @media(max-width:1100px){
   .wrap {width:90%}
-  .benefits li {gap:12px;padding:0 5%}
+  .benefits > li {gap:12px;padding:0 5%}
   .badge {width:60px;height:60px}
   .badge svg {width:34px}
-  .hero {background-position:56% center}
+  .hero .re-banner-slide img {object-position:56% center}
   .hero p {max-width:43vw}
   .heart {right:10%}
 }
@@ -72,9 +72,10 @@ footer .button svg {margin:0}
   .bar .button {margin-left:auto}
   nav {display:none}
   nav.open {display:grid;position:absolute;top:100%;left:0;width:100%;background:var(--paper);padding:20px 5% 32px;justify-items:start}
-  .benefits li {flex-direction:column;align-items:start}
+  .benefits > li {flex-direction:column;align-items:start}
   .choices {grid-template-columns:1fr}
-  .hero {min-height:480px;background-position:60% center}
+  .hero .re-banner-slide {min-height:480px}
+  .hero .re-banner-slide img {object-position:60% center}
   h1 {font-size:7.7vw}
   .heart {right:5%}
 }
@@ -84,7 +85,8 @@ footer .button svg {margin:0}
   .logo svg {width:36px}
   .bar .button {font-size:14px;padding:10px 15px}
   .bar .button svg {display:none}
-  .hero {text-align:center;background-size:auto 78vw;background-position:84% bottom;background-repeat:no-repeat;background-color:#deeffb;padding:38px 0 81vw}
+  .hero {text-align:center;background-color:#deeffb}
+  .hero .re-banner-slide {padding:38px 0 81vw}
   .hero:before {background:linear-gradient(#deeffb,transparent);height:7vw;top:auto;bottom:71.1vw}
   h1 {font-size:min(14vw,76px)}
   .hero p {font-size:17px;margin:22px auto 19px;max-width:365px}
@@ -92,7 +94,7 @@ footer .button svg {margin:0}
   .heart {width:10%;top:auto;bottom:58vw;right:13%}
   .wave {height:8vw}
   .benefits,.split {grid-template-columns:1fr;gap:28px;padding:38px 0}
-  .benefits li {flex-direction:row;border:none;padding:0;gap:18px;align-items:center}
+  .benefits > li {flex-direction:row;border:none;padding:0;gap:18px;align-items:center}
   .benefits p {margin-top:4px}
   #walks,#faq {padding:44px 0}
   .card {padding:24px}
