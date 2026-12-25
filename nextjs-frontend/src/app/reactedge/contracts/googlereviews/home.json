@@ -1,0 +1,4 @@
+{
+  "data": { "country": "gb", "title": "Google reviews", "layout": "horizontal" },
+  "integration": { "requires": ["googleMaps"] }
+}

@@ -1,0 +1,13 @@
+{
+  "data": {
+    "title": "Get in touch",
+    "intro": "Tell me about your dog, where you live and which mornings work best. I’ll reply with availability and prices.",
+    "endpoint": "/api/send/message",
+    "fields": [
+      { "name": "name", "label": "Your name", "required": true },
+      { "name": "email", "label": "Email address", "type": "email", "required": true },
+      { "name": "message", "label": "About your dog and preferred walks", "type": "textarea", "required": true }
+    ]
+  },
+  "integration": { "requires": ["cloudflare"] }
+}

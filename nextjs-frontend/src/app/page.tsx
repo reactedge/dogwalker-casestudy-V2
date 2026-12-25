@@ -3,7 +3,9 @@ import CardContent from "@/components/CardContent";
 import HeroCard from "@/components/HeroCard";
 import CategoryFaq from "./reactedge/widgets/CategoryFaq";
 import Header from "./Home/Header";
-import Benefits from "./Home/Benefits";
+import Usp from "./reactedge/widgets/Usp";
+import Banner from "./reactedge/widgets/Banner";
+import "@/styles/widgets.css";
 import About from "./Home/About";
 import Walks from "./Home/Walks";
 import Contact from "./Home/Contact";
@@ -26,11 +28,9 @@ export default function Home() {
       <Header />
       <main>
         <HeroCard>
-          <h1>Happy dogs.<br /><span>Fresh air.</span></h1>
-          <p>Early morning dog walks, seaside adventures and plenty of play. All breeds, all sizes, always welcome.</p>
-          <a className="button" href="#walks">Explore my walks <span aria-hidden="true">→</span></a>
+          <Banner />
         </HeroCard>
-        <Benefits />
+        <Usp />
         <About />
         <Walks />
         <section id="faq" aria-label="Walking FAQs" className="wrap">
