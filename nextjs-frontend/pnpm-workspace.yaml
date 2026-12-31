@@ -2,4 +2,8 @@ allowBuilds:
   sharp: false
   unrs-resolver: false
 minimumReleaseAgeExclude:
-  - '@reactedge/categoryfaq@0.0.5'
+  - '@reactedge/banner@2.0.1'
+  - '@reactedge/categoryfaq@1.0.1'
+  - '@reactedge/contactus@1.1.1'
+  - '@reactedge/regionmap@1.0.1'
+  - '@reactedge/usp@3.0.3'
