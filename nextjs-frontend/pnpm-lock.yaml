@@ -179,8 +179,8 @@ importers:
         specifier: 0.0.5
         version: 0.0.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@reactedge/contactus':
-        specifier: ^1.0.0
-        version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.1.0
+        version: 1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@reactedge/googlereviews':
         specifier: ^1.0.0
         version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -188,8 +188,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@reactedge/usp':
-        specifier: ^3.0.1
-        version: 3.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 3.0.2
+        version: 3.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       lucide-react:
         specifier: ^1.96.0
         version: 1.96.0(@types/react@19.3.4)(react@19.3.1)
@@ -715,8 +715,8 @@ packages:
       react: ^19.2.0
       react-dom: ^19.2.0
 
-  '@reactedge/contactus@1.0.0':
-    resolution: {integrity: sha512-lyONjfxlXVKtH3DiaHdtE4GNV3dhSxtrPHz2ge6xqzF+e4EDlyzlmpJUvm8o/kL3dVYBf7H4vWVqESEYa/5I1g==}
+  '@reactedge/contactus@1.1.0':
+    resolution: {integrity: sha512-46yTYdBKxLXyO6THKpaIE+K8Fcvu9So/avGeVr6sIwJjKiAldwcrdA2ASzU6VAa+KML0bsfGW1jNJr0oA1MpRw==}
     peerDependencies:
       react: ^19.2.0
       react-dom: ^19.2.0
@@ -733,8 +733,8 @@ packages:
       react: ^19.2.0
       react-dom: ^19.2.0
 
-  '@reactedge/usp@3.0.1':
-    resolution: {integrity: sha512-EyAyMiY65KtYlXRMxoCerP8AJzt0cLFY23A4scT2NWNv5yKIjhxk/WhbA5E/4QFFuT4JBEbD96O3JqqtIaSL6A==}
+  '@reactedge/usp@3.0.2':
+    resolution: {integrity: sha512-nvKpkSlwgvBD8MAOYKPxW+EYSk4EJuh7MgL93oB+x8v+62Q5LKNAN0vGuYhuk8JkSoHap7zao+IFnqhcG9mgiw==}
     peerDependencies:
       react: ^19.2.0
       react-dom: ^19.2.0
@@ -2662,7 +2662,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@reactedge/contactus@1.0.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@reactedge/contactus@1.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -2677,7 +2677,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@reactedge/usp@3.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@reactedge/usp@3.0.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)

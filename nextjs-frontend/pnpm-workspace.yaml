@@ -3,3 +3,5 @@ allowBuilds:
   unrs-resolver: false
 minimumReleaseAgeExclude:
   - '@reactedge/categoryfaq@0.0.5'
+  - '@reactedge/contactus@1.1.0'
+  - '@reactedge/usp@3.0.2'
