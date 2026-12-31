@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Mail, MapPin } from "lucide-react";
 import { email } from "../site";
 import ContactUs from "../reactedge/widgets/ContactUs";
@@ -12,6 +13,7 @@ export default function Contact() {
           <MapPin size={34} />
           <RegionMap contract={contract} enabled={hasBoundary} />
           <p>{coverage}</p>
+          <Link className="link" href="/privacy">Privacy and cookies</Link>
         </section>
         <section aria-label="Walking enquiries">
           <ContactUs />
