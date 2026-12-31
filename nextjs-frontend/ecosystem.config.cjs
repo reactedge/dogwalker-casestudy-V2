@@ -1,14 +1,19 @@
+const { loadEnvFile } = require("node:process");
+const { join } = require("node:path");
+
+loadEnvFile(join(__dirname, ".env"));
+
 module.exports = {
   apps: [
     {
-      name: "dogwalker-frontend",
+      name: process.env.APP_NAME,
       cwd: __dirname,
       script: "pnpm",
       interpreter: "none",
-      args: "start --hostname 127.0.0.1",
+      args: "start",
       env: {
         NODE_ENV: "production",
-        PORT: 3010,
+        PORT: process.env.PORT,
       },
     },
   ],
